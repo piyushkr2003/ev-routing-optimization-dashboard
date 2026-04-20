@@ -1,31 +1,33 @@
 # EV Routing Optimization Dashboard
 
-A decision-support system for optimizing electric vehicle (EV) delivery routes under real-world constraints such as vehicle capacity, battery range, and operational cost.
+A decision-support system for optimizing electric vehicle (EV) delivery routes under real-world operational constraints such as vehicle capacity, battery range, and cost efficiency.
 
 ---
 
 ## 🚀 Overview
 
-This project solves a real-world logistics problem by optimizing EV delivery routes while considering:
+Logistics operations involving EV fleets face complex trade-offs between delivery demand, battery limitations, and operational cost.
+This project addresses this challenge by building an optimization-driven dashboard that:
 
-* Vehicle capacity constraints
-* Battery range limitations
-* Cost efficiency
-* Real-world road distances (via OSRM)
+* Generates efficient delivery routes
+* Ensures battery feasibility
+* Minimizes operational cost
+* Provides actionable recommendations for fleet configuration
 
-The system not only generates optimized routes but also provides actionable recommendations to improve fleet efficiency.
+Unlike basic routing systems, this solution incorporates **real-world road distances using OSRM**, making results more practical and deployment-ready.
 
 ---
 
 ## ⚙️ Features
 
 * Route optimization using Google OR-Tools
-* Battery feasibility analysis
+* Battery feasibility validation for each route
 * Cost calculation and savings estimation
-* Real-world distance computation using OSRM API
-* Interactive Streamlit dashboard
+* Real-world distance computation via OSRM API
+* Interactive Streamlit-based dashboard
+* Clean KPI summaries and decision insights
 * Detailed vehicle-level route breakdown
-* Map visualization with route plotting
+* Map visualization with route paths and delivery points
 
 ---
 
@@ -42,20 +44,20 @@ The system not only generates optimized routes but also provides actionable reco
 
 ## ▶️ How to Run
 
-1. Clone the repository:
+Clone the repository:
 
 ```bash
 git clone https://github.com/piyushkr2003/ev-routing-optimization-dashboard.git
 cd ev-routing-optimization-dashboard
 ```
 
-2. Install dependencies:
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Run the app:
+Run the application:
 
 ```bash
 python -m streamlit run app.py
@@ -63,20 +65,21 @@ python -m streamlit run app.py
 
 ---
 
-## 📊 Example Use Case
+## 📊 Example Use Cases
 
-* Logistics companies optimizing EV fleets
-* Last-mile delivery planning
-* Cost reduction analysis
-* Smart city transportation systems
+* EV fleet optimization for logistics companies
+* Last-mile delivery route planning
+* Cost reduction and efficiency analysis
+* Smart mobility and urban transportation systems
 
 ---
 
 ## 📈 Key Highlights
 
-* Integrates optimization + real-world constraints
-* Uses road-network distances instead of straight-line estimates
+* Combines optimization algorithms with real-world constraints
+* Uses road-network distances instead of straight-line approximations
 * Provides decision-level insights, not just route outputs
+* Designed as a clean, recruiter-ready dashboard
 
 ---
 
