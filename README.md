@@ -80,6 +80,16 @@ python -m streamlit run app.py
 * Uses road-network distances instead of straight-line approximations
 * Provides decision-level insights, not just route outputs
 * Designed as a clean, recruiter-ready dashboard
+---
+
+## 🔮 Future Improvements
+
+* Integrate live traffic data for dynamic route optimization
+* Add time-window constraints for delivery scheduling
+* Incorporate charging station planning for EVs
+* Enable multi-day and large-scale fleet optimization
+* Deploy as a web application for real-time usage
+
 
 ---
 
